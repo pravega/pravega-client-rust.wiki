@@ -15,8 +15,11 @@
 
 ## Build tools
 * Linter - https://crates.io/crates/clippy
+* Code formatter - https://github.com/rust-lang/rustfmt
 * Licence audit - https://crates.io/crates/cargo-license
+* Security audit - https://rustsec.org/
 * Randomized testing - https://crates.io/crates/quickcheck
 * Code coverage - https://crates.io/crates/cargo-tarpaulin
+* Profiler - https://github.com/svenstaro/cargo-profiler
 * Comparison of mocking libraries - https://asomers.github.io/mock_shootout/
 
