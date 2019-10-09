@@ -1,17 +1,17 @@
 ## Rust language concepts
 
 ## FFI tools
-* C/C++ [cbindgen](https://github.com/eqrion/cbindgen)
-* C/C++ [rust-bindgen](https://github.com/rust-lang/rust-bindgen)
-* Node.js [neon](https://github.com/neon-bindings/neon)
-* Python [PyO3](https://github.com/PyO3/PyO3)
-* Wasm [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen)
+* C/C++ - [cbindgen](https://github.com/eqrion/cbindgen)
+* C/C++ - [rust-bindgen](https://github.com/rust-lang/rust-bindgen)
+* Node.js - [neon](https://github.com/neon-bindings/neon)
+* Python - [PyO3](https://github.com/PyO3/PyO3)
+* Wasm - [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen)
 
 ## Useful libraries
-* Netty equivalent [tokio](https://github.com/tokio-rs/tokio)
-* Bytes manipulation [bytes](https://crates.io/crates/bytes)
-* Serialization tools [serde](https://crates.io/crates/serde)
-* Lombok like [derive_more](https://crates.io/crates/derive_more)
+* Netty equivalent - [tokio](https://github.com/tokio-rs/tokio)
+* Bytes manipulation - [bytes](https://crates.io/crates/bytes)
+* Serialization tools - [serde](https://crates.io/crates/serde)
+* Lombok like - [derive_more](https://crates.io/crates/derive_more)
 
 ## Build tools
 * Linter - https://crates.io/crates/clippy
