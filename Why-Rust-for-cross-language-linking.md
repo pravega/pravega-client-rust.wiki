@@ -87,7 +87,7 @@ Similarly it allows for control of how memory is allocated and who is responsibl
 
 Safety combined with Rust's great packaging tools has made it the language of choice for writing small reusable libraries.
 As a point of comparison: Go has more total developers who know the language, but Rust has more [open source libraries available for download](http://modulecounts.com) 
-and is adding new ones more quickly than Go. This may be important depending on how frequently you need to look for a library to depend on.
+and is adding new ones more quickly than Go. This may be important depending on how frequently you need to look for a library to depend on. For example the [process for linking Python to Go](https://medium.com/learning-the-go-programming-language/calling-go-functions-from-other-languages-4c7d8bcc69bf) is has significantly less automation and tooling than [doing the equivalent in Rust](https://pyo3.rs/)
 
 ### Tradeoffs
 Explicitness is a double edged sword. It makes writing code a lot more explicit which may slow down writing code when there 
