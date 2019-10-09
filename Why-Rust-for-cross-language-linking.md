@@ -119,3 +119,6 @@ Rust uses the additional information to provide additional guarantees. Specifica
 This is a direct result of Rust's ownership model
 which is its most unique feature. [And is leveraged in many ways to provide strong guarantees](https://youtu.be/cDFSrVhnZKo)
 
+# Frameworks
+
+In reality we probably won't have to deal with all that, because Rust has high level frameworks like: PyO3 (pyo3.rs) for python, Neon (neon-bindings.com) for NodeJs, Helix (github.com/tildeio/helix) for Ruby and cbindgen (github.com/eqrion/cbindgen) for C and C++ which make it very easy to make cross language calls, because they've automated all of this work.
