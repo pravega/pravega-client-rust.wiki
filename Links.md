@@ -25,4 +25,4 @@
 * Code coverage - https://crates.io/crates/cargo-tarpaulin
 * Profiler - https://github.com/svenstaro/cargo-profiler
 * Comparison of mocking libraries - https://asomers.github.io/mock_shootout/
-
+* Travis integration - https://crates.io/crates/cargo-travis
