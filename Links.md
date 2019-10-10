@@ -15,6 +15,7 @@
 * Bytes manipulation - [bytes](https://crates.io/crates/bytes)
 * Serialization tools - [serde](https://crates.io/crates/serde)
 * Lombok like - [derive_more](https://crates.io/crates/derive_more)
+* gRPC client - [tonic](https://github.com/hyperium/tonic)
 
 ## Build tools
 * Linter - https://crates.io/crates/clippy
