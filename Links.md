@@ -14,7 +14,7 @@
 * Netty equivalent - [tokio](https://github.com/tokio-rs/tokio)
 * Bytes manipulation - [bytes](https://crates.io/crates/bytes)
 * Serialization tools - [serde](https://crates.io/crates/serde)
-* Lombok like - [derive_more](https://crates.io/crates/derive_more), [derivative](https://mcarton.github.io/rust-derivative/)
+* Lombok like - [derive_more](https://crates.io/crates/derive_more), [derivative](https://mcarton.github.io/rust-derivative/), [derive_builder](https://crates.io/crates/derive_builder)
 * gRPC client - [tonic](https://github.com/hyperium/tonic)
 
 ## Build tools
