@@ -9,6 +9,7 @@
 * Node.js - [neon](https://github.com/neon-bindings/neon)
 * Python - [PyO3](https://github.com/PyO3/PyO3)
 * Wasm - [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen)
+* C# code gen utilities - [translator](https://crates.io/crates/translator) or [oaidl](https://docs.rs/oaidl/0.2.1/oaidl/)
 
 ## Useful libraries
 * Netty equivalent - [tokio](https://github.com/tokio-rs/tokio)
