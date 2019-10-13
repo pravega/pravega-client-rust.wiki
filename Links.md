@@ -1,7 +1,7 @@
 ## Rust language concepts
 
 ## Guides
-* [Calling Rust from C#](https://blog.datalust.co/rust-at-datalust-how-we-integrate-rust-with-csharp/) - [Code  example based on post](https://github.com/KodrAus/rust-csharp-ffi)
+* [A C# calling Rust guide](https://blog.datalust.co/rust-at-datalust-how-we-integrate-rust-with-csharp/) - [Code  example based on post](https://github.com/KodrAus/rust-csharp-ffi)
 * [Another C# calling Rust guide](https://dev.to/living_syn/calling-rust-from-c-6hk)
 * [Rust calling C# code](https://medium.com/@chyyran/calling-c-natively-from-rust-1f92c506289d)
 
