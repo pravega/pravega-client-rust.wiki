@@ -11,13 +11,13 @@
 * Node.js - [neon](https://github.com/neon-bindings/neon)
 * Python - [PyO3](https://github.com/PyO3/PyO3)
 * Wasm - [wasm-bindgen](https://github.com/rustwasm/wasm-bindgen)
-* C# code gen utilities - [translator](https://crates.io/crates/translator) or [oaidl](https://docs.rs/oaidl/0.2.1/oaidl/)
+* C# code gen utilities - [translator](https://crates.io/crates/translator) or [oaidl](https://docs.rs/oaidl/0.2.1/oaidl/). -- might not need either of these, as we will be writing a non-trivial amount of C# code to create the interface.
 
 ## Useful libraries
 * Netty equivalent - [tokio](https://github.com/tokio-rs/tokio)
 * Bytes manipulation - [bytes](https://crates.io/crates/bytes)
 * Serialization tools - [serde](https://crates.io/crates/serde)
-* Lombok like - [derive_more](https://crates.io/crates/derive_more), [derivative](https://mcarton.github.io/rust-derivative/), [derive_builder](https://crates.io/crates/derive_builder)
+* Lombok like - [derive_more](https://crates.io/crates/derive_more), [derivative](https://mcarton.github.io/rust-derivative/), [derive_builder](https://crates.io/crates/derive_builder). -- might not need as Derive already covers most common things.
 * gRPC client - [tonic](https://github.com/hyperium/tonic)
 * Command line args parser - [structopt](https://docs.rs/structopt)
 * [List of commonly used libraries](https://tkaitchuck.github.io/Rust4JavaDevelopers/cargo.html#dependencies)
