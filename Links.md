@@ -19,6 +19,8 @@
 * Serialization tools - [serde](https://crates.io/crates/serde)
 * Lombok like - [derive_more](https://crates.io/crates/derive_more), [derivative](https://mcarton.github.io/rust-derivative/), [derive_builder](https://crates.io/crates/derive_builder)
 * gRPC client - [tonic](https://github.com/hyperium/tonic)
+* Command line args parser - [structopt](https://docs.rs/structopt)
+* [List of commonly used libraries](https://tkaitchuck.github.io/Rust4JavaDevelopers/cargo.html#dependencies)
 
 ## Build tools
 * Linter - https://crates.io/crates/clippy
