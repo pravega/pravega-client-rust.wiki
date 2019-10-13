@@ -25,8 +25,11 @@
 * Code formatter - https://github.com/rust-lang/rustfmt
 * Licence audit - https://crates.io/crates/cargo-license
 * Security audit - https://rustsec.org/
-* Randomized testing - https://crates.io/crates/quickcheck
+* Randomized testing - https://crates.io/crates/quickcheck and https://crates.io/crates/proptest
+* Failure injection - https://crates.io/crates/fail
+* Model testing - https://docs.rs/model/
 * Code coverage - https://crates.io/crates/cargo-tarpaulin
 * Profiler - https://github.com/svenstaro/cargo-profiler
+* Flame graphs - https://crates.io/crates/flamegraph
 * Comparison of mocking libraries - https://asomers.github.io/mock_shootout/
 * Travis integration - https://crates.io/crates/cargo-travis
