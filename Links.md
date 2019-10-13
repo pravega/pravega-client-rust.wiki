@@ -1,7 +1,7 @@
 ## Rust language concepts
 
 ## Guides
-* [Calling Rust from C#](https://blog.datalust.co/rust-at-datalust-how-we-integrate-rust-with-csharp/)
+* [Calling Rust from C#](https://blog.datalust.co/rust-at-datalust-how-we-integrate-rust-with-csharp/) - [Code  discussed](https://github.com/KodrAus/rust-csharp-ffi)
 
 ## FFI tools
 * C/C++ - [cbindgen](https://github.com/eqrion/cbindgen)
