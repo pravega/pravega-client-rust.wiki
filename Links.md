@@ -4,6 +4,7 @@
 * [A C# calling Rust guide](https://blog.datalust.co/rust-at-datalust-how-we-integrate-rust-with-csharp/) - [Code  example based on post](https://github.com/KodrAus/rust-csharp-ffi)
 * [Another C# calling Rust guide](https://dev.to/living_syn/calling-rust-from-c-6hk)
 * [Rust calling C# code](https://medium.com/@chyyran/calling-c-natively-from-rust-1f92c506289d)
+* [FFI examples](https://github.com/alexcrichton/rust-ffi-examples)
 
 ## FFI tools
 * C/C++ - [cbindgen](https://github.com/eqrion/cbindgen)
