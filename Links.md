@@ -5,6 +5,7 @@
 * [Another C# calling Rust guide](https://dev.to/living_syn/calling-rust-from-c-6hk)
 * [Rust calling C# code](https://medium.com/@chyyran/calling-c-natively-from-rust-1f92c506289d)
 * [FFI examples](https://github.com/alexcrichton/rust-ffi-examples)
+* [Passing data into a Go channel from native code](https://github.com/matiasinsaurralde/cgo-channels)
 
 ## FFI tools
 * C/C++ - [cbindgen](https://github.com/eqrion/cbindgen)
