@@ -23,6 +23,7 @@
 * gRPC client - [tonic](https://github.com/hyperium/tonic)
 * Command line args parser - [structopt](https://docs.rs/structopt)
 * [List of commonly used libraries](https://tkaitchuck.github.io/Rust4JavaDevelopers/cargo.html#dependencies)
+* Oauth client - [oidc](https://docs.rs/oidc)
 
 ## Build tools
 * Linter - https://crates.io/crates/clippy
