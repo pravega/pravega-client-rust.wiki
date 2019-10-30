@@ -16,7 +16,12 @@
    * Use oneshot channel to manage replies
 1. Server command line
 1. ByteStreamWriter
+   * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
 1. ByteStreamReader
+   * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
+1. EventStreamReaderImpl
+   * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
+   * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
 1. EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
 1. TableSegment
