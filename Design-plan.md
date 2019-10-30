@@ -15,6 +15,7 @@
 1. RawClient
    * Use oneshot channel to manage replies
 1. Server command line
+   * Verify wire compatibility test.
 1. ByteStreamWriter
    * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
 1. ByteStreamReader
