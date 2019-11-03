@@ -38,3 +38,8 @@
 * Flame graphs - https://crates.io/crates/flamegraph
 * Comparison of mocking libraries - https://asomers.github.io/mock_shootout/
 * Travis integration - https://crates.io/crates/cargo-travis
+
+## Other (mostly possible future integrations)
+* Cargo wasi command - https://alexcrichton.github.io/cargo-wasi/index.html
+* FastSpark - https://github.com/rajasekarv/native_spark
+* Gstreamer - https://github.com/sdroege/gstreamer-rs
