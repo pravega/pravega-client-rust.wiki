@@ -5,6 +5,7 @@
 1. Controller command line
    * Use structopt
 1. Connection factory
+   * Provide a fixed interface so that additional impls can be added.
 1. Connection pool
    * Use ownership model based on a "connectionGuard" to return connections to pool.
 1. Decode frames of wire commands
