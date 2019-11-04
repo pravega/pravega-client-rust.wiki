@@ -14,7 +14,8 @@
    * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
    * Need to manage lifetimes.
 1. RawClient
-   * Use oneshot channel to manage replies
+   * Need layer to connect receiving bytes to reply listener.
+   * Use oneshot channel to manage replies (Like a completable future)
 1. Server command line
    * Verify wire compatibility test.
 1. ByteStreamWriter
@@ -33,6 +34,9 @@
    * Ownership + Functions make updates very clean.
 1. ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
+1. Authentication
+   * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
+
 
 ## Unordered
 * Metrics
