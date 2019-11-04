@@ -33,23 +33,34 @@
    * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
    * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
    * Read call can return an enum.
+1. Authentication
+   * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
 1. TableSegment
    * Need a read mode to receive updates.
 1. TableSynchronizer
    * Ownership + Functions make updates very clean.
+1. Membership tracker
+   * Similar to example to automatically detect host failures.
 1. ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
-1. Authentication
-   * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
 1. Checkpoints
    * Use reader group state similar to Java.
    * Needs to call into the event reader. (Inverse dependency)
 1. TxnSegmentWriter
+   * Could add support for a per-key transaction... But we need timeout.
 1. TxnEventStreamWriter
    * Needs to take time to pass to the controller
 1. Watermarking
    * EventStreamWriter noteTime
    * Reader side is similar to checkpoints, using reader group. Can call into event stream reader similar to a CP.
+1. Batch client API.
+1. Event pointer support.
+1. Read/Ack API
+   * Pull from segment and return as needed, blocking for outstanding on Checkpoint.
+   * Auto manage membership with tracker.
+1. Jumbo event support.
+   * Stream event from a non-affiliated txn segment.
+
 
 ## Unordered
 * Metrics
@@ -57,4 +68,6 @@
 * Reactor
 * Internal Serialization
 * Testing tools
+* Integrations with external tools
+
 
