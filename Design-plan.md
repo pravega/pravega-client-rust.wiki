@@ -24,11 +24,15 @@
 1. ByteStreamReader
    * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
 1. EventSegmentReader
-1. EventStreamReaderImpl
-   * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
-   * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
 1. EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
+1. Segmented Readers
+   * Need API to poll for segments
+1. EventStreamReaderImpl
+   * Unlike java, doesn't manage segments. These are passed in externally. So group state is independent as opposed to a managed component.
+   * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
+   * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
+   * Read call can return an enum.
 1. TableSegment
    * Need a read mode to receive updates.
 1. TableSynchronizer
@@ -37,6 +41,9 @@
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
 1. Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
+1. Checkpoints
+   * Use reader group state similar to Java.
+   * Needs to call into the event reader. (Inverse dependency)
 
 
 ## Unordered
