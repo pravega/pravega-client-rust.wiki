@@ -44,7 +44,12 @@
 1. Checkpoints
    * Use reader group state similar to Java.
    * Needs to call into the event reader. (Inverse dependency)
-
+1. TxnSegmentWriter
+1. TxnEventStreamWriter
+   * Needs to take time to pass to the controller
+1. Watermarking
+   * EventStreamWriter noteTime
+   * Reader side is similar to checkpoints, using reader group. Can call into event stream reader similar to a CP.
 
 ## Unordered
 * Metrics
