@@ -7,11 +7,12 @@
 1. Connection factory
 1. Connection pool
    * Use ownership model based on a "connectionGuard" to return connections to pool.
+1. Decode frames of wire commands
+1. Serialization
+   * Use ownership to manage borrowing and non-copying.
 1. Client Factory
    * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
    * Need to manage lifetimes.
-1. Serialization
-   * Use ownership to manage borrowing and non-copying.
 1. RawClient
    * Use oneshot channel to manage replies
 1. Server command line
