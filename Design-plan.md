@@ -1,66 +1,66 @@
 # Components
-1. Controller client
+ - [ ] Controller client
    * Use async gRPC calls based on Tonic.
    * Code gen from proto in main repo
-1. Controller command line
+ - [ ] Controller command line
    * Use structopt
-1. Connection factory
+ - [ ] Connection factory
    * Provide a fixed interface so that additional impls can be added.
-1. Connection pool
+ - [ ] Connection pool
    * Use ownership model based on a "connectionGuard" to return connections to pool.
-1. Decode frames of wire commands
-1. Serialization
+ - [ ] Decode frames of wire commands
+ - [ ] Serialization
    * Use ownership to manage borrowing and non-copying.
-1. Client Factory
-   * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
-   * Need to manage lifetimes.
-1. RawClient
+ - [ ] RawClient
    * Need layer to connect receiving bytes to reply listener.
    * Use oneshot channel to manage replies (Like a completable future)
-1. Server command line
+ - [ ] Client Factory
+   * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
+   * Need to manage lifetimes.
+ - [ ] Server command line
    * Verify wire compatibility test.
-1. ByteStreamWriter
+ - [ ] ByteStreamWriter
    * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
-1. ByteStreamReader
+ - [ ] ByteStreamReader
    * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
-1. EventSegmentReader
-1. EventStreamWriterImpl
+ - [ ] EventSegmentReader
+ - [ ] EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
-1. Segmented Readers
+ - [ ] Segmented Readers
    * Need API to poll for segments
-1. Python bindings.
+ - [ ] Python bindings.
    * Use Py03
-1. EventStreamReaderImpl
+ - [ ] EventStreamReaderImpl
    * Unlike java, doesn't manage segments. These are passed in externally. So group state is independent as opposed to a managed component.
    * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
    * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
    * Read call can return an enum.
-1. TableSegment
+ - [ ] TableSegment
    * Need a read mode to receive updates.
-1. TableSynchronizer
+ - [ ] TableSynchronizer
    * Ownership + Functions make updates very clean.
-1. Authentication
+ - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
-1. Membership tracker
+ - [ ] Membership tracker
    * Similar to example to automatically detect host failures.
-1. ReaderGroupState
+ - [ ] ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
-1. Checkpoints
+ - [ ] Checkpoints
    * Use reader group state similar to Java.
    * Needs to call into the event reader. (Inverse dependency)
-1. TxnSegmentWriter
+ - [ ] TxnSegmentWriter
    * Could add support for a per-key transaction... But we need timeout.
-1. TxnEventStreamWriter
+ - [ ] TxnEventStreamWriter
    * Needs to take time to pass to the controller
-1. Watermarking
+ - [ ] Watermarking
    * EventStreamWriter noteTime
    * Reader side is similar to checkpoints, using reader group. Can call into event stream reader similar to a CP.
-1. Batch client API.
-1. Event pointer support.
-1. Read/Ack API
+ - [ ] Batch client API.
+ - [ ] Event pointer support.
+ - [ ] Read/Ack API
    * Pull from segment and return as needed, blocking for outstanding on Checkpoint.
    * Auto manage membership with tracker.
-1. Jumbo event support.
+ - [ ] Jumbo event support.
    * Stream event from a non-affiliated txn segment.
 
 
