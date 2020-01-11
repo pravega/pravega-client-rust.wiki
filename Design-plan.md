@@ -1,15 +1,15 @@
 # Components
- - [ ] Controller client
+ - [x] Controller client
    * Use async gRPC calls based on Tonic.
    * Code gen from proto in main repo
  - [ ] Controller command line
    * Use structopt
- - [ ] Connection factory
+ - [x] Connection factory
    * Provide a fixed interface so that additional impls can be added.
  - [ ] Connection pool
    * Use ownership model based on a "connectionGuard" to return connections to pool.
- - [ ] Decode frames of wire commands
- - [ ] Serialization
+ - [x] Decode frames of wire commands
+ - [x] Serialization
    * Use ownership to manage borrowing and non-copying.
  - [ ] RawClient
    * Need layer to connect receiving bytes to reply listener.
