@@ -28,23 +28,23 @@
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
  - [ ] Segmented Readers
    * Need API to poll for segments
- - [ ] Python bindings.
-   * Use Py03
+ - [ ] TableSegment
+   * Need a read mode to receive updates.
+ - [ ] TableSynchronizer
+   * Ownership + Functions make updates very clean.
  - [ ] EventStreamReaderImpl
    * Unlike java, doesn't manage segments. These are passed in externally. So group state is independent as opposed to a managed component.
    * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
    * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
    * Read call can return an enum.
- - [ ] TableSegment
-   * Need a read mode to receive updates.
- - [ ] TableSynchronizer
-   * Ownership + Functions make updates very clean.
+ - [ ] ReaderGroupState
+   * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
+ - [ ] Python bindings.
+   * Use Py03
  - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
  - [ ] Membership tracker
    * Similar to example to automatically detect host failures.
- - [ ] ReaderGroupState
-   * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
  - [ ] Checkpoints
    * Use reader group state similar to Java.
    * Needs to call into the event reader. (Inverse dependency)
