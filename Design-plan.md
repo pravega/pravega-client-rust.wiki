@@ -64,7 +64,8 @@
    * Stream event from a non-affiliated txn segment.
 
 
-## Unordered
+## Common
+These may interact with many components and may have language specific functionality.
 * Metrics
 * Logging
 * Reactor
