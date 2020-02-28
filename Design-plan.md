@@ -2,11 +2,11 @@
  - [x] Controller client
    * Use async gRPC calls based on Tonic.
    * Code gen from proto in main repo
- - [ ] Controller command line
+ - [x] Controller command line
    * Use structopt
  - [x] Connection factory
    * Provide a fixed interface so that additional impls can be added.
- - [ ] Connection pool
+ - [x] Connection pool
    * Use ownership model based on a "connectionGuard" to return connections to pool.
  - [x] Decode frames of wire commands
  - [x] Serialization
