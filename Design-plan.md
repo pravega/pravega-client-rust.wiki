@@ -12,7 +12,7 @@
  - [x] Decode frames of wire commands
  - [x] Serialization
    * Use ownership to manage borrowing and non-copying.
- - [ ] RawClient
+ - [x] RawClient
    * Need layer to connect receiving bytes to reply listener.
    * Use oneshot channel to manage replies (Like a completable future)
 ## Milestone 2
@@ -24,8 +24,7 @@
  - [ ] EventSegmentReader
  - [ ] EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
- - [ ] Segmented Readers
-   * Need API to poll for segments
+
 ## Milestone 3
  - [ ] TableSegment
    * Need a read mode to receive updates.
@@ -33,6 +32,8 @@
    * Ownership + Functions make updates very clean.
  - [ ] ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
+ - [ ] Segmented Readers
+   * Need API to poll for segments
  - [ ] EventStreamReaderImpl
    * Unlike java, doesn't manage segments. These are passed in externally. So group state is independent as opposed to a managed component.
    * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
