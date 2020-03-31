@@ -19,7 +19,7 @@
  - [ ] Client Factory
    * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
    * Need to manage lifetimes.
- - [ ] Server command line
+ - [x] Server command line
    * Verify wire compatibility test.
  - [ ] EventSegmentReader
  - [ ] EventStreamWriterImpl
