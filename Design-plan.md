@@ -21,7 +21,7 @@
    * Need to manage lifetimes.
  - [x] Server command line
    * Verify wire compatibility test.
- - [ ] EventSegmentReader
+ - [x] EventSegmentReader
  - [ ] EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
 
