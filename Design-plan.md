@@ -22,7 +22,7 @@
  - [x] Server command line
    * Verify wire compatibility test.
  - [x] EventSegmentReader
- - [ ] EventStreamWriterImpl
+ - [x] EventStreamWriterImpl
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
 
 ## Milestone 3
