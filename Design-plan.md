@@ -16,7 +16,7 @@
    * Need layer to connect receiving bytes to reply listener.
    * Use oneshot channel to manage replies (Like a completable future)
 ## Milestone 2
- - [ ] Client Factory
+ - [x] Client Factory
    * Create other components and act as a meta service interface so they can instantiate appropriate dependencies as needed.
    * Need to manage lifetimes.
  - [x] Server command line
