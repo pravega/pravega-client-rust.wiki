@@ -26,7 +26,7 @@
    * Inflight manager - Use enum passed into mpsc on both ends to avoid mutexes and define order. 
 
 ## Milestone 3
- - [ ] TableSegment
+ - [x] TableSegment
    * Need a read mode to receive updates.
  - [ ] TableSynchronizer - **Currently blocked on server side support for tailing a table segment**
    * Ownership + Functions make updates very clean.
