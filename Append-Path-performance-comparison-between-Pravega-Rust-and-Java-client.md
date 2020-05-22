@@ -20,8 +20,9 @@ cargo bench
 # Initial Result
 | 100 Byte Event | Rust   | Java   |
 |----------------|--------|--------|
-| 1K writes      | 8ms    | 129ms  |
-| 100K writes    | 774ms  | 1610ms |
-| 1M writes      | 7960ms | 8392ms |
+| 1K writes      | 8ms    | 174ms  |
+| 10K writes     | 77ms   | 408ms  |
+| 100K writes    | 774ms  | 2391ms |
+| 1M writes      | 7960ms | 15123ms |
 
-Looks like Rust Client has a linear latency increasing as the load increases and Java has a constant overhead for small workload but performs well when the workload increases. It is probably because the Java client is pretty optimized and Rust client doesn't have that yet. However, it does show that an optimized Rust client might have a great chance beating Java.
+Rust Client has a linear latency increasing as the load increases and Java has a constant overhead for small workload but performs well when the workload increases. It is probably because the Java client is pretty optimized and Rust client doesn't have that yet. However, Rust client still beats Java client even it's not optimized and it may be better after a performance tuning.
