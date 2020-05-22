@@ -17,6 +17,8 @@ Navigate to the root directory and run
 cargo bench
 ```
 
+For Java client benchmark, check the [self test](https://github.com/pravega/pravega/wiki/Local-Stress-Testing) tool.
+
 # Initial Result
 | 100 Byte Event | Rust   | Java   |
 |----------------|--------|--------|
