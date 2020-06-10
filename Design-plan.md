@@ -42,22 +42,22 @@
 ## Milestone 4
  - [ ] Python bindings.
    * Use Py03
- - [ ] TxnSegmentWriter
+ - [x] TxnSegmentWriter
    * Could add support for a per-key transaction... But we need timeout.
- - [ ] TxnEventStreamWriter
+ - [x] TxnEventStreamWriter
    * Needs to take time to pass to the controller
 ## Milestone 5
  - [ ] ByteStreamWriter
    * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
  - [ ] ByteStreamReader
    * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
+ - [ ] Event pointer support.
+ - [ ] Authentication
+   * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
+## Milestone 6
  - [ ] Checkpoints
    * Use reader group state similar to Java.
    * Needs to call into the event reader. (Inverse dependency)
- - [ ] Event pointer support.
-## Milestone 6
- - [ ] Authentication
-   * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
  - [ ] Membership tracker
    * Similar to example to automatically detect host failures.
 ## Milestone 7
