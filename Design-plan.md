@@ -28,7 +28,8 @@
 ## Milestone 3
  - [x] TableSegment
    * Need a read mode to receive updates.
- - [ ] TableSynchronizer - **Currently blocked on server side support for tailing a table segment**
+ - [x] TableSynchronizer
+   * Was delayed on server side support for tailing a table segment
    * Ownership + Functions make updates very clean.
  - [ ] ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
@@ -40,7 +41,7 @@
    * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
    * Read call can return an enum.
 ## Milestone 4
- - [ ] Python bindings.
+ - [x] Python bindings.
    * Use Py03
  - [x] TxnSegmentWriter
    * Could add support for a per-key transaction... But we need timeout.
