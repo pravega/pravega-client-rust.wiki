@@ -56,9 +56,9 @@
  - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
 ## Milestone 6
- - [ ] Checkpoints
-   * Use reader group state similar to Java.
-   * Needs to call into the event reader. (Inverse dependency)
+ ~~- [ ] Checkpoints~~
+   * ~~Use reader group state similar to Java.~~
+   * ~~Needs to call into the event reader. (Inverse dependency)~~
  - [ ] Membership tracker
    * Similar to example to automatically detect host failures.
 ## Milestone 7
