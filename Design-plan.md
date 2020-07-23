@@ -31,7 +31,7 @@
  - [x] TableSynchronizer
    * Was delayed on server side support for tailing a table segment
    * Ownership + Functions make updates very clean.
- - [ ] ReaderGroupState
+ - [x] ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
  - [ ] Segmented Readers
    * Need API to poll for segments
