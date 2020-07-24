@@ -13,6 +13,8 @@ This page indicates the current state of the API implementation.
 | StreamTransaction#abort| X | X | X | X| - |
 |StreamManager#create_scope| X | X | X | X | - |
 |StreamManager#delete_scope| X | X | X | X | - |
-|StreamManager#create_stream| X | X | X | X | - |
+|StreamManager#create_stream [1] | X | X | X | X | - |
 |StreamManager#seal_stream| X | X | X | X | - |
 |StreamManager#delete_stream| X | X | X | X | - |
+
+[1] - All stream retention and auto scale policy is not supported.
