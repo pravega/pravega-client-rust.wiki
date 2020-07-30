@@ -79,7 +79,7 @@
 These may interact with many components and may have language specific functionality.
  - [ ] Metrics
  - [ ] Logging
- - [ ] Reactor
+ - [x] Reactor
  - [x] Internal Serialization
  - [ ] Testing tools
  - [ ] Integrations with external tools
