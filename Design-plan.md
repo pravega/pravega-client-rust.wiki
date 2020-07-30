@@ -55,6 +55,8 @@
  - [ ] Event pointer support.
  - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
+ - [ ] TLS support
+   * Both for client -> controller and client -> server
 ## Milestone 6
  ~~- [ ] Checkpoints~~
    * ~~Use reader group state similar to Java.~~
