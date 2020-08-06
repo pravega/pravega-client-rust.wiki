@@ -48,9 +48,9 @@
  - [x] TxnEventStreamWriter
    * Needs to take time to pass to the controller
 ## Milestone 5
- - [ ] ByteStreamWriter
+ - [x] ByteStreamWriter
    * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
- - [ ] ByteStreamReader
+ - [x] ByteStreamReader
    * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
  - [ ] Event pointer support.
  - [ ] Authentication
