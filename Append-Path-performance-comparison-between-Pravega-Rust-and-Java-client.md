@@ -20,12 +20,14 @@ cargo bench
 For Java client benchmark, check the [self test](https://github.com/pravega/pravega/wiki/Local-Stress-Testing) tool.
 
 # Result
-| 100 Byte Event | Rust client  | Improved Rust client(serde_bytes) | Java client  |
-|----------------|--------------|-----------------------------------|--------------|
-| 1K writes      | 8ms    |1.98ms| 174ms  |
-| 10K writes     | 77ms   |20ms| 408ms  |
-| 100K writes    | 774ms  |204ms| 2391ms |
-| 1M writes      | 7960ms |1913ms| 15123ms |
+CPU: Intel Core i7-8700K 3.70GHZ
+
+| 100 Byte Event | Rust client  | Java client  |
+|----------------|--------------|--------------|
+| 1K writes      | 1.98ms    | 164ms  |
+| 10K writes     | 20ms   | 408ms  |
+| 100K writes    | 204ms  | 2391ms |
+| 1M writes      | 1913ms | 15123ms |
 
 Rust Client has a linear latency increasing as the load increases and Java has a constant overhead for small workload but performs well when the workload increases. It is probably because the Java client is pretty optimized and Rust client doesn't have that yet. However, Rust client still beats Java client even it's not optimized and it may be better after a performance tuning.
 
