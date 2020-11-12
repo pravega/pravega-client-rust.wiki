@@ -52,7 +52,6 @@
    * Can use append blocks by feeding into a channel and draining it into a single block in a loop.
  - [x] ByteStreamReader
    * Always keep a future of a task pending by pushing completed data into a non-buffered channel.
- - [ ] Event pointer support.
  - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
  - [x] TLS support
@@ -61,6 +60,7 @@
  ~~- [ ] Checkpoints~~
    * ~~Use reader group state similar to Java.~~
    * ~~Needs to call into the event reader. (Inverse dependency)~~
+ - [ ] Event pointer support.
  - [ ] Membership tracker
    * Similar to example to automatically detect host failures.
 ## Milestone 7
@@ -68,9 +68,9 @@
    * EventStreamWriter noteTime
    * Reader side is similar to checkpoints, using reader group. Can call into event stream reader similar to a CP.
  - [ ] Batch client API.
- - [ ] Read/Ack API
-   * Pull from segment and return as needed, blocking for outstanding on Checkpoint.
-   * Auto manage membership with tracker.
+ - ~~[ ] Read/Ack API~~
+   * ~~Pull from segment and return as needed, blocking for outstanding on Checkpoint.~~
+   * ~~Auto manage membership with tracker.~~
  - [ ] Jumbo event support.
    * Stream event from a non-affiliated txn segment.
 
