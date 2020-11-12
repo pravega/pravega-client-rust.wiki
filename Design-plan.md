@@ -33,9 +33,9 @@
    * Ownership + Functions make updates very clean.
  - [x] ReaderGroupState
    * Create MultiKeyLatestItemSequentialProcessor for the non-one-off updates.
- - [ ] Segmented Readers
+ - [x] Segmented Readers
    * Need API to poll for segments
- - [ ] EventStreamReaderImpl
+ - [x] EventStreamReaderImpl
    * Unlike java, doesn't manage segments. These are passed in externally. So group state is independent as opposed to a managed component.
    * Pull from segments into a 'current' buffer. (because individual events are handed to calles not blocks)
    * Caller can fill buffer if room from completed futures and then read from buffer. If no completed futures and empty buffer it can select on them.
@@ -55,7 +55,7 @@
  - [ ] Event pointer support.
  - [ ] Authentication
    * Need a client to talk to keycloak to get a token to send to the controller. (This uses a standard protocol)
- - [ ] TLS support
+ - [x] TLS support
    * Both for client -> controller and client -> server
 ## Milestone 6
  ~~- [ ] Checkpoints~~
