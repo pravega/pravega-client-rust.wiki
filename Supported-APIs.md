@@ -16,7 +16,8 @@ This page indicates the current state of the API implementation.
 |StreamManager#create_stream |X | X [1] | X [1]| X[1] | X[1] | - |
 |StreamManager#seal_stream|X| X | X | X | X | - |
 |StreamManager#delete_stream|X| X | X | X | X | - |
-|StreamReader| X|-|-|X|-|
+|StreamReader| X|[2]|[2]|[2]|X|
 |ByteStreamWriter|X|
 
 [1] - All stream retention and auto scale policy is not supported.
+[2] - StreamReader provides an Async Python binding. It requires at least Python 3.8.
