@@ -19,6 +19,13 @@ cargo bench
 
 For Java client benchmark, check the [self test](https://github.com/pravega/pravega/wiki/Local-Stress-Testing) tool.
 
+## How to run Flamegraph to diagnose performance bottleneck
+Install [Flamegraph](https://github.com/flamegraph-rs/flamegraph).
+
+Notice that you may need to set `kernel.perf_event_paranoid` to `0` to enable CPU event data for `perf`, one possible way is `sudo sh -c " echo 0 > /proc/sys/kernel/kptr_restrict"`
+
+In theory `cargo flamegraph --bench benchname` could work. If it doesn't you can run `flamegraph /path/to/executable` to get the result. Result is `flamegraph.svg` by default stored in the project directory.
+
 # Result
 CPU: Intel Core i7-8700K 3.70GHZ
 
