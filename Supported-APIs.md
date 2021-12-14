@@ -4,6 +4,7 @@ This page indicates the current state of the API implementation.
 |-------------|-----|-----|-----------|-------|
 | EventWriter |X|X| X | - |
 | EventReader |X| X|X[1]| - |
+| ReaderGroup| X| X| X| - |
 | TxnWriter |X|X| X |  -|
 | Transaction  |X|X| X |  - |
 | ByteStreamWriter|X|X| -| -|
