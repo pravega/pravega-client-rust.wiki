@@ -7,8 +7,8 @@ This page indicates the current state of the API implementation.
 | ReaderGroup| X| X| X| - |
 | TxnWriter |X|X| X |  -|
 | Transaction  |X|X| X |  - |
-| ByteStreamWriter|X|X| -| -|
-| ByteStreamReader|X|X| -| -|
+| ByteStreamWriter|X|X| X | -|
+| ByteStreamReader|X|X| X | -|
 | StateSynchronizer |X|-| -| -|
 | TableSynchronizer |-|X| -| -|
 | KeyValueTable |X|X| -| -|
