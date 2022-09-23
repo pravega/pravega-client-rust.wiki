@@ -18,8 +18,9 @@
 ## Release Nodejs client
 1. Ensure the version in the [Cargo.toml](https://github.com/pravega/pravega-client-rust/blob/e4f7beb257aa1b4447fe8aa03e3032dd93f243d8/bindings/Cargo.toml#L3) file corresponds to the release version.
 2. For the version in package.json, there is no need to alter it because the workflow will change it to the tag version, though it is recommended to update it for clarity.
-3. Steps 4 and 5 are automated by a github [workflow](https://github.com/pravega/pravega-client-rust/blob/master/.github/workflows/tagPublish.yml).
-4. The native node add-ons for Linux, macOS, and Windows will be built first and uploaded to the github release with the same tag. (It will not create a github release so the release page needs to be created first or the job will fail.)
-5. Then the javascript code will be compiled and uploaded to https://www.npmjs.com/package/@pravega/pravega. This workflow will be triggered only when the last job succeeds.
-6. Publish the auto-created github release page otherwise the users won't be able to pull the prebuilt binaries.
+3. Steps 4, 5, and 6 are automated by a github [workflow](https://github.com/pravega/pravega-client-rust/blob/master/.github/workflows/tagPublish.yml).
+4. A draft github release page is created automatically.
+5. The native node add-ons for Linux, macOS, and Windows will be built first and uploaded to the github release with the same tag.
+6. Then the javascript code will be compiled and uploaded to https://www.npmjs.com/package/@pravega/pravega. This workflow will be triggered only when the previous jobs succeed.
+7. Publish the auto-created github release page otherwise the users won't be able to pull the prebuilt binaries.
 
