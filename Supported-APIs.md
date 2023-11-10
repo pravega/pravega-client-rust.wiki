@@ -1,6 +1,6 @@
 This page indicates the current state of the API implementation.
 
-| API details                   | Java | RUST | Python 3.6, 3.7, 3.8, 3.9, 3.10 | NodeJs | Go |
+| API details                   | Java | RUST | Python 3.6, 3.7, 3.8, 3.9, 3.10, 3.11 | NodeJs | Go |
 |-------------------------------|------|------|---------------------------|--------|----------|
 | EventWriter                   | X    | X    | X                         | X      | X        | 
 | EventReader                   | X    | X    | X[1]                      | X      | X        |
