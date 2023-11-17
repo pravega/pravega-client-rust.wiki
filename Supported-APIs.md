@@ -9,6 +9,8 @@ This page indicates the current state of the API implementation.
 | Transaction                   | X    | X    | X                         | X      | -        |
 | ByteStreamWriter              | X    | X    | X                         | -      | -        |
 | ByteStreamReader              | X    | X    | X                         | -      | -        |
+| RevisionStreamClient          | X    | -    | -                         | -      | -        |
+| IndexStreams                  | *[3] | X    | -                         | -      | -        |
 | StateSynchronizer             | X    | -    | -                         | -      | -        |
 | TableSynchronizer             | -    | X    | -                         | -      | -        |
 | KeyValueTable                 | X    | X    | -                         | -      | -        |
@@ -24,3 +26,4 @@ This page indicates the current state of the API implementation.
 
 1. StreamReader provides an Async Python binding. It requires at least Python 3.6+.
 2. This requires PRAVEGA 0.10.x, enabled as part of PR https://github.com/pravega/pravega-client-rust/pull/281
+3. Internal support for index streams exists in Java client but it is not exposed as a public API
